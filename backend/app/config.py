@@ -9,13 +9,13 @@ class Settings(BaseSettings):
     DATABASE_URL: str = "sqlite:///./nf_hering.db"
 
     # IMAP
-    IMAP_HOST: str = "imap.gmail.com"
+    IMAP_HOST: str = "mail.heringpoa.com.br"
     IMAP_PORT: int = 993
     IMAP_EMAIL: str = ""
     IMAP_PASSWORD: str = ""
 
     # SMTP
-    SMTP_HOST: str = "email-ssl.com.br"
+    SMTP_HOST: str = "mail.heringpoa.com.br"
     SMTP_PORT: int = 465
     SMTP_EMAIL: str = ""
     SMTP_PASSWORD: str = ""
