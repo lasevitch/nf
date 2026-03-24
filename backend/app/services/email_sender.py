@@ -43,8 +43,7 @@ def send_report_email(
             part.add_header("Content-Disposition", f'attachment; filename="{filename}"')
             msg.attach(part)
 
-        with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT) as server:
-            server.starttls()
+        with smtplib.SMTP_SSL(settings.SMTP_HOST, settings.SMTP_PORT) as server:
             server.login(settings.SMTP_EMAIL, settings.SMTP_PASSWORD)
             server.sendmail(settings.SMTP_EMAIL, to_emails, msg.as_string())
 

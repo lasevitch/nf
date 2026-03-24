@@ -15,8 +15,8 @@ class Settings(BaseSettings):
     IMAP_PASSWORD: str = ""
 
     # SMTP
-    SMTP_HOST: str = "smtp.gmail.com"
-    SMTP_PORT: int = 587
+    SMTP_HOST: str = "email-ssl.com.br"
+    SMTP_PORT: int = 465
     SMTP_EMAIL: str = ""
     SMTP_PASSWORD: str = ""
 
